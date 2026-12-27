@@ -34,7 +34,7 @@
 | # | App | Latest | Highlights | Download |
 | :---: | --- | :---: | --- | :---: |
 | **1** | **[PrudhviAudioFx](https://github.com/rockstar-prudhviraj/PrudhviAudioFx)** | ![v1.3.1](https://img.shields.io/github/v/release/rockstar-prudhviraj/PrudhviAudioFx?style=flat-square&label=&color=059669) | Hardened, zero-telemetry Android AudioFX & Equalizer (Kotlin & Jetpack Compose). 14 DSP modes (Slowed + Reverb, Nightcore, Lo-Fi, 8D Orbit), optional Live AI stem separation, thermal/memory/disk guards, Obsidian Studio UI, Android 7.0+. | [⬇ ARM64](https://github.com/rockstar-prudhviraj/PrudhviAudioFx/releases/download/v1.3.1/PrudhviAudioFx-v1.3.1-arm64-v8a.apk) · [Universal](https://github.com/rockstar-prudhviraj/PrudhviAudioFx/releases/download/v1.3.1/PrudhviAudioFx-v1.3.1-universal.apk) |
-| **2** | **[PrudhviLudo](https://github.com/rockstar-prudhviraj/PrudhviLudo)** | ![v2.1](https://img.shields.io/github/v/release/rockstar-prudhviraj/PrudhviLudo?style=flat-square&label=&color=F59E0B) | 100% offline Android board-game hub (Kotlin & Jetpack Compose). 2–6P Ludo, Computer vs AI, **numbered 1–100 Snakes & Ladders (3 unique themes)**, 8-slot Tournaments, skins, Spin Wheel, Quests, Season Pass, 15 languages & synthesized audio. | [⬇ APK](https://github.com/rockstar-prudhviraj/PrudhviLudo/releases/download/v2.1/PrudhviLudo-v2.1.apk) |
+| **2** | **[PrudhviLudo](https://github.com/rockstar-prudhviraj/PrudhviLudo)** | ![v2.2](https://img.shields.io/github/v/release/rockstar-prudhviraj/PrudhviLudo?style=flat-square&label=&color=F59E0B) | 100% offline, **signed R8-optimized** Android board-game hub (Kotlin & Jetpack Compose). **New royal icon & refreshed Hub UI**, top-right window controls (`—`/`□`/`✕`), 2–6P Ludo, AI, numbered 1–100 Snakes & Ladders, 8-slot Tournaments, 15 languages & hardened audio. | [⬇ Signed APK](https://github.com/rockstar-prudhviraj/PrudhviLudo/releases/download/v2.2/PrudhviLudo-v2.2.apk) |
 
 ---
 
@@ -43,7 +43,7 @@
 | # | App | Latest | Highlights | Download |
 | :---: | --- | :---: | --- | :---: |
 | **3** | **[PrudhviAudioFx-Windows](https://github.com/rockstar-prudhviraj/PrudhviAudioFx-Windows)** | ![v1.2.0](https://img.shields.io/github/v/release/rockstar-prudhviraj/PrudhviAudioFx-Windows?style=flat-square&label=&color=0284C7) | Signed Windows 10/11 (64-bit) all-apps AudioFX with **UVR-MDX-NET Live AI** stem separation (Only Music / Only Instruments / Only Voice), 0.74s overlap-add, zero-drift resampling, Native C DSP, Studio Player, WAV Export & Anti-Crash Watchdog. | [⬇ EXE](https://github.com/rockstar-prudhviraj/PrudhviAudioFx-Windows/releases/download/v1.2.0/PrudhviAudioFx-Windows-v1.2.exe) |
-| **4** | **[PrudhviLudo-Windows](https://github.com/rockstar-prudhviraj/PrudhviLudo-Windows)** | ![v2.1](https://img.shields.io/github/v/release/rockstar-prudhviraj/PrudhviLudo-Windows?style=flat-square&label=&color=7C3AED) | 100% offline portable Windows board-game hub (Kotlin 2.5 & Compose Desktop). Includes bundled JDK 21 runtime, **numbered 1–100 Snakes & Ladders (3 unique themes)**, 2–6P Ludo, AI, Tournaments, Java Sound PCM audio (`22050 ↔ 44100 Hz`) & 15 languages. | [⬇ ZIP](https://github.com/rockstar-prudhviraj/PrudhviLudo-Windows/releases/download/v2.1/PrudhviLudo-Windows-v2.1.zip) |
+| **4** | **[PrudhviLudo-Windows](https://github.com/rockstar-prudhviraj/PrudhviLudo-Windows)** | ![v2.2](https://img.shields.io/github/v/release/rockstar-prudhviraj/PrudhviLudo-Windows?style=flat-square&label=&color=7C3AED) | 100% offline portable Windows board-game hub (Kotlin 2.5 & Compose Desktop). Bundled JDK 21 runtime + `PrudhviLudo.exe`, **custom title bar (`—`/`□`/`✕` + `F11`)**, new royal icon, refreshed Hub UI, 2–6P Ludo, Snakes & Ladders, Tournaments & Java Sound audio. | [⬇ EXE ZIP](https://github.com/rockstar-prudhviraj/PrudhviLudo-Windows/releases/download/v2.2/PrudhviLudo-Windows-v2.2.zip) |
 
 ---
 
@@ -57,7 +57,7 @@
     <img src="https://raw.githubusercontent.com/rockstar-prudhviraj/PrudhviAudioFx/main/docs/screenshots/05-studio.png" alt="PrudhviAudioFx Studio Player" width="210" />
   </a>
   <a href="https://github.com/rockstar-prudhviraj/PrudhviLudo">
-    <img src="https://raw.githubusercontent.com/rockstar-prudhviraj/PrudhviLudo/main/docs/preview-v2.0.png" alt="Prudhvi Ludo Home Hub" width="210" />
+    <img src="https://raw.githubusercontent.com/rockstar-prudhviraj/PrudhviLudo/main/docs/home-hub-v2.2.png" alt="Prudhvi Ludo v2.2 Home Hub" width="210" />
   </a>
 </p>
 
@@ -108,11 +108,11 @@
 
 ---
 
-## 🗺 Upcoming Roadmap
+## ✅ Recently Shipped (`v2.2`)
 
-- **[PrudhviLudo #3](https://github.com/rockstar-prudhviraj/PrudhviLudo/issues/3)** — UI & App Icon Redesign (`v2.2`) across Android & Windows
-- **[PrudhviLudo-Windows #1](https://github.com/rockstar-prudhviraj/PrudhviLudo-Windows/issues/1)** — Top-right **Minimize (`—`)**, **Fullscreen (`□`)**, and **Close (`✕`)** window controls (`v2.2`)
-- **[PrudhviLudo #4](https://github.com/rockstar-prudhviraj/PrudhviLudo/issues/4)** — Optional **Minimize / Fullscreen / Close** controls for Android (`v2.2`)
+- **[PrudhviLudo #3](https://github.com/rockstar-prudhviraj/PrudhviLudo/issues/3)** — New royal app icon & refreshed Home Hub UI shipped in `v2.2` (Android & Windows)
+- **[PrudhviLudo-Windows #1](https://github.com/rockstar-prudhviraj/PrudhviLudo-Windows/issues/1)** — Custom draggable title bar with **Minimize (`—`)**, **Fullscreen (`□` / `◱`)**, and **Close (`✕`)** controls
+- **[PrudhviLudo #4](https://github.com/rockstar-prudhviraj/PrudhviLudo/issues/4)** — Top-right **Minimize / Fullscreen / Close** controls for Android (`v2.2`)
 
 ---
 
