@@ -4,7 +4,7 @@
 
 <p>
   <strong>Offline-first Android &amp; Windows Developer</strong> · B.Tech CSE (Data Science) @ <strong>Godavari Global University (GGU)</strong><br/>
-  Building crash-hardened apps in <strong>audio DSP</strong>, <strong>real-time AI stem separation</strong>, and <strong>mobile/desktop board games</strong>.
+  Building crash-hardened apps in <strong>audio DSP</strong>, <strong>real-time AI stem separation</strong>, <strong>tactical action games</strong>, and <strong>mobile/desktop board games</strong>.
 </p>
 
 <p>
@@ -33,8 +33,9 @@
 
 | # | App | Latest | Highlights | Download |
 | :---: | --- | :---: | --- | :---: |
-| **1** | **[PrudhviAudioFx](https://github.com/rockstar-prudhviraj/PrudhviAudioFx)** | ![v1.3.1](https://img.shields.io/github/v/release/rockstar-prudhviraj/PrudhviAudioFx?style=flat-square&label=&color=059669) | Hardened, zero-telemetry Android AudioFX & Equalizer (Kotlin & Jetpack Compose). 14 DSP modes (Slowed + Reverb, Nightcore, Lo-Fi, 8D Orbit), optional Live AI stem separation, thermal/memory/disk guards, Obsidian Studio UI, Android 7.0+. | [⬇ ARM64](https://github.com/rockstar-prudhviraj/PrudhviAudioFx/releases/download/v1.3.1/PrudhviAudioFx-v1.3.1-arm64-v8a.apk) · [Universal](https://github.com/rockstar-prudhviraj/PrudhviAudioFx/releases/download/v1.3.1/PrudhviAudioFx-v1.3.1-universal.apk) |
-| **2** | **[PrudhviLudo](https://github.com/rockstar-prudhviraj/PrudhviLudo)** | ![v2.2](https://img.shields.io/github/v/release/rockstar-prudhviraj/PrudhviLudo?style=flat-square&label=&color=F59E0B) | 100% offline, **signed R8-optimized** Android board-game hub (Kotlin & Jetpack Compose). **New royal icon & refreshed Hub UI**, top-right window controls (`—`/`□`/`✕`), 2–6P Ludo, AI, numbered 1–100 Snakes & Ladders, 8-slot Tournaments, 15 languages & hardened audio. | [⬇ Signed APK](https://github.com/rockstar-prudhviraj/PrudhviLudo/releases/download/v2.2/PrudhviLudo-v2.2.apk) |
+| **1** | **[Prudhvi Dion Strike](https://github.com/rockstar-prudhviraj/Prudhvi-Dion-Strike)** | ![v1.5.1](https://img.shields.io/github/v/release/rockstar-prudhviraj/Prudhvi-Dion-Strike?style=flat-square&label=&color=EA580C) | Offline-first **landscape tactical action game** (Kotlin, Jetpack Compose & Material 3). **Multiplayer with bots & LAN player**, 2P Offline Duel, `+10` Kill / `+5` Knock Dion scoring, 4 seasonal themes, startup Tutorial Guide, Luck Royale, `PDS-AntiCrashGuard` & daily GitHub Actions health checks. | [⬇ Signed APK](https://github.com/rockstar-prudhviraj/Prudhvi-Dion-Strike/releases/download/v1.5.1/app-release.apk) |
+| **2** | **[PrudhviAudioFx](https://github.com/rockstar-prudhviraj/PrudhviAudioFx)** | ![v1.3.3](https://img.shields.io/github/v/release/rockstar-prudhviraj/PrudhviAudioFx?style=flat-square&label=&color=059669) | Hardened, zero-telemetry Android AudioFX & Equalizer (Kotlin & Jetpack Compose). 14 DSP modes (Slowed + Reverb, Nightcore, Lo-Fi, 8D Orbit), optional Live AI stem separation, long-term stability & thermal/memory/disk guards, Obsidian Studio UI, Android 7.0+. | [⬇ ARM64](https://github.com/rockstar-prudhviraj/PrudhviAudioFx/releases/download/v1.3.3/PrudhviAudioFx-v1.3.3-arm64-v8a.apk) · [v7a](https://github.com/rockstar-prudhviraj/PrudhviAudioFx/releases/download/v1.3.3/PrudhviAudioFx-v1.3.3-armeabi-v7a.apk) · [Universal](https://github.com/rockstar-prudhviraj/PrudhviAudioFx/releases/download/v1.3.3/PrudhviAudioFx-v1.3.3-universal.apk) |
+| **3** | **[PrudhviLudo](https://github.com/rockstar-prudhviraj/PrudhviLudo)** | ![v2.2](https://img.shields.io/github/v/release/rockstar-prudhviraj/PrudhviLudo?style=flat-square&label=&color=F59E0B) | 100% offline, **signed R8-optimized** Android board-game hub (Kotlin & Jetpack Compose). Royal icon & refreshed Hub UI, top-right window controls (`—`/`□`/`✕`), 2–6P Ludo, AI, numbered 1–100 Snakes & Ladders, 8-slot Tournaments, 15 languages & hardened audio. | [⬇ Signed APK](https://github.com/rockstar-prudhviraj/PrudhviLudo/releases/download/v2.2/PrudhviLudo-v2.2.apk) |
 
 ---
 
@@ -42,8 +43,8 @@
 
 | # | App | Latest | Highlights | Download |
 | :---: | --- | :---: | --- | :---: |
-| **3** | **[PrudhviAudioFx-Windows](https://github.com/rockstar-prudhviraj/PrudhviAudioFx-Windows)** | ![v1.2.0](https://img.shields.io/github/v/release/rockstar-prudhviraj/PrudhviAudioFx-Windows?style=flat-square&label=&color=0284C7) | Signed Windows 10/11 (64-bit) all-apps AudioFX with **UVR-MDX-NET Live AI** stem separation (Only Music / Only Instruments / Only Voice), 0.74s overlap-add, zero-drift resampling, Native C DSP, Studio Player, WAV Export & Anti-Crash Watchdog. | [⬇ EXE](https://github.com/rockstar-prudhviraj/PrudhviAudioFx-Windows/releases/download/v1.2.0/PrudhviAudioFx-Windows-v1.2.exe) |
-| **4** | **[PrudhviLudo-Windows](https://github.com/rockstar-prudhviraj/PrudhviLudo-Windows)** | ![v2.2](https://img.shields.io/github/v/release/rockstar-prudhviraj/PrudhviLudo-Windows?style=flat-square&label=&color=7C3AED) | 100% offline portable Windows board-game hub (Kotlin 2.5 & Compose Desktop). Bundled JDK 21 runtime + `PrudhviLudo.exe`, **custom title bar (`—`/`□`/`✕` + `F11`)**, new royal icon, refreshed Hub UI, 2–6P Ludo, Snakes & Ladders, Tournaments & Java Sound audio. | [⬇ EXE ZIP](https://github.com/rockstar-prudhviraj/PrudhviLudo-Windows/releases/download/v2.2/PrudhviLudo-Windows-v2.2.zip) |
+| **4** | **[PrudhviAudioFx-Windows](https://github.com/rockstar-prudhviraj/PrudhviAudioFx-Windows)** | ![v1.3.1](https://img.shields.io/github/v/release/rockstar-prudhviraj/PrudhviAudioFx-Windows?style=flat-square&label=&color=0284C7) | Signed Windows 10/11 (64-bit) all-apps AudioFX with **UVR-MDX-NET Live AI** stem separation (Only Music / Only Instruments / Only Voice), 0.74s overlap-add, zero-drift resampling, Native C DSP, Studio Player, WAV Export, long-term stability audit & Anti-Crash Watchdog. | [⬇ EXE](https://github.com/rockstar-prudhviraj/PrudhviAudioFx-Windows/releases/download/v1.3.1/PrudhviAudioFx-Windows-v1.3.1.exe) |
+| **5** | **[PrudhviLudo-Windows](https://github.com/rockstar-prudhviraj/PrudhviLudo-Windows)** | ![v2.2](https://img.shields.io/github/v/release/rockstar-prudhviraj/PrudhviLudo-Windows?style=flat-square&label=&color=7C3AED) | 100% offline portable Windows board-game hub (Kotlin 2.5 & Compose Desktop). Bundled JDK 21 runtime + `PrudhviLudo.exe`, custom title bar (`—`/`□`/`✕` + `F11`), royal icon, refreshed Hub UI, 2–6P Ludo, Snakes & Ladders, Tournaments & Java Sound audio. | [⬇ EXE ZIP](https://github.com/rockstar-prudhviraj/PrudhviLudo-Windows/releases/download/v2.2/PrudhviLudo-Windows-v2.2.zip) |
 
 ---
 
@@ -81,11 +82,11 @@
 - **University:** Godavari Global University (GGU), Rajahmundry, Andhra Pradesh
 - **Program:** B.Tech in Computer Science & Engineering (Data Science) — Section `CSE(DS) - 02`
 - **Current Coursework:** Problem Solving & Programming in Python, Fundamentals of Digital Electronics, Linear Algebra & Calculus, Engineering Physics, Environmental Science
-- **Focus Areas:** Offline-first Android & Windows apps, audio DSP & real-time AI stem separation, Kotlin/Jetpack Compose, Python, Data Science, and low-level Android tooling
+- **Focus Areas:** Offline-first Android & Windows apps, tactical & board games, audio DSP & real-time AI stem separation, Kotlin/Jetpack Compose, Python, Data Science, and low-level Android tooling
 
 ---
 
-## 🧰 Tech Stack & Tools
+## 🛠️ Tech Stack & Tools
 
 <p>
   <img src="https://img.shields.io/badge/Kotlin-7F52FF?style=for-the-badge&logo=kotlin&logoColor=white" alt="Kotlin" />
@@ -96,27 +97,28 @@
   <img src="https://img.shields.io/badge/Android%20Studio-3DDC84?style=for-the-badge&logo=androidstudio&logoColor=0B1220" alt="Android Studio" />
   <img src="https://img.shields.io/badge/Qt6%20%2F%20PySide6-41CD52?style=for-the-badge&logo=qt&logoColor=0B1220" alt="Qt6" />
   <img src="https://img.shields.io/badge/ONNX%20Runtime-005CED?style=for-the-badge&logo=onnx&logoColor=white" alt="ONNX Runtime" />
+  <img src="https://img.shields.io/badge/GitHub%20Actions-2088FF?style=for-the-badge&logo=githubactions&logoColor=white" alt="GitHub Actions" />
   <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" alt="Git" />
   <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
   <img src="https://img.shields.io/badge/VS%20Code-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white" alt="VS Code" />
 </p>
 
 - **Languages:** Kotlin, Python, C, C++
-- **Mobile & Desktop:** Android Studio, Jetpack Compose (`ViewModel`, `StateFlow`), Compose Desktop, Material UI
+- **Mobile & Desktop:** Android Studio, Jetpack Compose (`ViewModel`, `StateFlow`), Compose Desktop, Material 3
 - **Audio & AI:** Native C DSP, UVR-MDX-NET Live AI stem separation, overlap-add resampling
-- **Tooling & Utilities:** Git, GitHub, VS Code, `adb` / `fastboot`, `scrcpy`, Google Apps Script
+- **Automation & Tooling:** GitHub Actions (automated daily test/lint/build checks), Git, GitHub, VS Code, `adb` / `fastboot`, `scrcpy`, Google Apps Script
 
 ---
 
-## ✅ Recently Shipped (`v2.2`)
+## ✅ Recently Shipped
 
-- **[PrudhviLudo #3](https://github.com/rockstar-prudhviraj/PrudhviLudo/issues/3)** — New royal app icon & refreshed Home Hub UI shipped in `v2.2` (Android & Windows)
-- **[PrudhviLudo-Windows #1](https://github.com/rockstar-prudhviraj/PrudhviLudo-Windows/issues/1)** — Custom draggable title bar with **Minimize (`—`)**, **Fullscreen (`□` / `◱`)**, and **Close (`✕`)** controls
-- **[PrudhviLudo #4](https://github.com/rockstar-prudhviraj/PrudhviLudo/issues/4)** — Top-right **Minimize / Fullscreen / Close** controls for Android (`v2.2`)
+- **[Prudhvi-Dion-Strike v1.5.1](https://github.com/rockstar-prudhviraj/Prudhvi-Dion-Strike/releases/tag/v1.5.1)** — Full rebrand to **Prudhvi Dion Strike** (`com.prudhviraj.prudhvidionstrike`), signed release APK, **multiplayer with bots + LAN player** ([Issue #1](https://github.com/rockstar-prudhviraj/Prudhvi-Dion-Strike/issues/1)), and automated **daily 8:15 AM IST** bug/crash/build checks on GitHub Actions
+- **[PrudhviAudioFx v1.3.3](https://github.com/rockstar-prudhviraj/PrudhviAudioFx/releases/tag/v1.3.3)** & **[Windows v1.3.1](https://github.com/rockstar-prudhviraj/PrudhviAudioFx-Windows/releases/tag/v1.3.1)** — Long-term stability & zero-crash audit releases (signed APKs & Windows EXE)
+- **[PrudhviLudo v2.2](https://github.com/rockstar-prudhviraj/PrudhviLudo/releases/tag/v2.2)** & **[Windows v2.2](https://github.com/rockstar-prudhviraj/PrudhviLudo-Windows/releases/tag/v2.2)** — Royal icon, refreshed Home Hub UI ([PrudhviLudo #3](https://github.com/rockstar-prudhviraj/PrudhviLudo/issues/3)), and custom window controls ([Android #4](https://github.com/rockstar-prudhviraj/PrudhviLudo/issues/4) · [Windows #1](https://github.com/rockstar-prudhviraj/PrudhviLudo-Windows/issues/1))
 
 ---
 
-## 📫 Contact
+## 📬 Contact
 
 - **Primary Email:** `rajp36215628@gmail.com`
 - **Student Email (GGU):** `261uds0112@ggu.edu.in`
