@@ -4,7 +4,7 @@
 
 <p>
   <strong>Offline-first Android &amp; Windows Developer</strong> · B.Tech CSE (Data Science) @ <strong>Godavari Global University (GGU)</strong><br/>
-  Building crash-hardened apps in <strong>audio DSP</strong>, <strong>real-time AI stem separation</strong>, <strong>tactical action games</strong>, and <strong>mobile/desktop board games</strong>.
+  Building crash-hardened apps in <strong>audio DSP</strong>, <strong>real-time AI stem separation</strong>, <strong>tactical action games</strong>, <strong>board games</strong>, and <strong>Windows gaming utilities</strong>.
 </p>
 
 <p>
@@ -39,12 +39,13 @@
 
 ---
 
-## 💻 Windows Apps
+## 💻 Windows Apps & Utilities
 
 | # | App | Latest | Highlights | Download |
 | :---: | --- | :---: | --- | :---: |
 | **4** | **[PrudhviAudioFx-Windows](https://github.com/rockstar-prudhviraj/PrudhviAudioFx-Windows)** | ![v1.3.1](https://img.shields.io/github/v/release/rockstar-prudhviraj/PrudhviAudioFx-Windows?style=flat-square&label=&color=0284C7) | Signed Windows 10/11 (64-bit) all-apps AudioFX with **UVR-MDX-NET Live AI** stem separation (Only Music / Only Instruments / Only Voice), 0.74s overlap-add, zero-drift resampling, Native C DSP, Studio Player, WAV Export, long-term stability audit & Anti-Crash Watchdog. | [⬇ EXE](https://github.com/rockstar-prudhviraj/PrudhviAudioFx-Windows/releases/download/v1.3.1/PrudhviAudioFx-Windows-v1.3.1.exe) |
 | **5** | **[PrudhviLudo-Windows](https://github.com/rockstar-prudhviraj/PrudhviLudo-Windows)** | ![v2.2](https://img.shields.io/github/v/release/rockstar-prudhviraj/PrudhviLudo-Windows?style=flat-square&label=&color=7C3AED) | 100% offline portable Windows board-game hub (Kotlin 2.5 & Compose Desktop). Bundled JDK 21 runtime + `PrudhviLudo.exe`, custom title bar (`—`/`□`/`✕` + `F11`), royal icon, refreshed Hub UI, 2–6P Ludo, Snakes & Ladders, Tournaments & Java Sound audio. | [⬇ EXE ZIP](https://github.com/rockstar-prudhviraj/PrudhviLudo-Windows/releases/download/v2.2/PrudhviLudo-Windows-v2.2.zip) |
+| **6** | **[Prudhvi Cheat Codes for GTA](https://github.com/rockstar-prudhviraj/prudhvi-cheat-codes-for-gta)** | ![v1.0](https://img.shields.io/github/v/release/rockstar-prudhviraj/prudhvi-cheat-codes-for-gta?style=flat-square&label=&color=EC4899) | Zero-injection **GTA: Vice City (PC)** Alt-shortcut cheat system (Python & Win32 `RegisterHotKey` / `SendInput`). All **57 native cheats** (`26 Alt+Letter`, `10 Alt+Number`, `21 Alt+Shift+Letter`), dark search/filter GUI, auto-launcher `.bat`, confirmation beep & printable 2-page A4 PDF cheat sheet. *(No game files included.)* | [⬇ ZIP](https://github.com/rockstar-prudhviraj/prudhvi-cheat-codes-for-gta/releases/download/v1.0/Prudhvi-Cheat-Codes-For-GTA-v1.0.zip) · [PDF](https://github.com/rockstar-prudhviraj/prudhvi-cheat-codes-for-gta/blob/main/docs/GTA_Vice_City_Cheat_Shortcuts.pdf) |
 
 ---
 
@@ -112,6 +113,7 @@
 
 ## ✅ Recently Shipped
 
+- **[prudhvi-cheat-codes-for-gta v1.0](https://github.com/rockstar-prudhviraj/prudhvi-cheat-codes-for-gta/releases/tag/v1.0)** — Zero-injection Alt-shortcut cheat system & launcher for **GTA: Vice City (PC)** with all **57 native cheats**, dark GUI, beep feedback & printable 2-page A4 PDF/TXT reference sheets *(scripts & docs only; no game files included)*
 - **[Prudhvi-Dion-Strike v1.5.1](https://github.com/rockstar-prudhviraj/Prudhvi-Dion-Strike/releases/tag/v1.5.1)** — Full rebrand to **Prudhvi Dion Strike** (`com.prudhviraj.prudhvidionstrike`), signed release APK, **multiplayer with bots + LAN player** ([Issue #1](https://github.com/rockstar-prudhviraj/Prudhvi-Dion-Strike/issues/1)), and automated **daily 8:15 AM IST** bug/crash/build checks on GitHub Actions
 - **[PrudhviAudioFx v1.3.3](https://github.com/rockstar-prudhviraj/PrudhviAudioFx/releases/tag/v1.3.3)** & **[Windows v1.3.1](https://github.com/rockstar-prudhviraj/PrudhviAudioFx-Windows/releases/tag/v1.3.1)** — Long-term stability & zero-crash audit releases (signed APKs & Windows EXE)
 - **[PrudhviLudo v2.2](https://github.com/rockstar-prudhviraj/PrudhviLudo/releases/tag/v2.2)** & **[Windows v2.2](https://github.com/rockstar-prudhviraj/PrudhviLudo-Windows/releases/tag/v2.2)** — Royal icon, refreshed Home Hub UI ([PrudhviLudo #3](https://github.com/rockstar-prudhviraj/PrudhviLudo/issues/3)), and custom window controls ([Android #4](https://github.com/rockstar-prudhviraj/PrudhviLudo/issues/4) · [Windows #1](https://github.com/rockstar-prudhviraj/PrudhviLudo-Windows/issues/1))
